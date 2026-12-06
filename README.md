@@ -19,7 +19,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Launch Fusion 360 and open a new design.
 2. Select Create Sketch and choose the Top Plane.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181310.png)
 
 ### Step 2: Drawing the Base Slot
 
@@ -27,14 +27,14 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 2. Construct a slot with a centre distance of 56 mm and a radius of 18 mm.
 3. Complete the sketch using Finish Sketch.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181313.png)
 
 ### Step 3: Forming the Base
 
 1. Select the slot profile and activate the Extrude feature.
 2. Set the extrusion value to 8 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181317.png)
 
 
 3. Confirm the operation to obtain the base component.
@@ -45,11 +45,12 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 1. Create a sketch on the upper face of the base.
 2. Draw two circles of diameter 16 mm at the opposite ends of the slot.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181320.png)
 
 3. Finish the sketch and use Extrude to form the holes.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181343.png
+)
 
 ### Step 5: Adding the Main Rectangular Portion
 
@@ -67,7 +68,8 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 1. Choose Chamfer from the Modify menu.
 
-![image alt]()
+![image alt](
+https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181347.png)
 
 2. Select the required edges of the rectangular portion.
 3. Apply chamfer to obtain the specified triangular cut profile.
@@ -101,14 +103,14 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 1. Finish design.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181350.png)
 
 ### Step 13: Creating the Engineering Drawing
 
 1. Switch to the Drawing workspace.
 2. Select the ISO drawing standard.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181354.png)
 
 3. Place the isometric view of the completed component.
 
@@ -128,11 +130,11 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ### 3D Model
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181358.png)
 
 ### 2D Engineering Drawing
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX.No.-2.2-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/7e694b4b16876b4eb1156e922d1f30d4becf86a3/Screenshot%202026-12-06%20181404.png)
 
 ## RESULT
 
