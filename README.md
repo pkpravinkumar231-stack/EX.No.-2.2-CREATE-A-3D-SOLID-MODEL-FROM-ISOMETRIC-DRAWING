@@ -1,112 +1,139 @@
-# EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
 
-## AIM: 
+# Ex.No.-2.2 - Create a 3D Solid Model from Isometric Drawing
 
-To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
+## AIM
 
-## REQUIREMENTS:
-1. Autodesk fusion 360
+To sketch the given drawing with dimensions using Fusion 360 tool.
+
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## PROCEDURE
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+### Step 1: Creating a New Sketch
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+1. Launch Fusion 360 and open a new design.
+2. Select Create Sketch and choose the Top Plane.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+![image alt]()
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+### Step 2: Drawing the Base Slot
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+1. Open the Create menu and select the Center-to-Center Slot option.
+2. Construct a slot with a centre distance of 56 mm and a radius of 18 mm.
+3. Complete the sketch using Finish Sketch.
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+![image alt]()
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+### Step 3: Forming the Base
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+1. Select the slot profile and activate the Extrude feature.
+2. Set the extrusion value to 8 mm.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
-
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
-
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
-
-Output:
-
-## RESULT: 
-Thus, the 3D model is created from given isometric drawing.
+![image alt]()
 
 
+3. Confirm the operation to obtain the base component.
+
+
+### Step 4: Making the Circular Holes
+
+1. Create a sketch on the upper face of the base.
+2. Draw two circles of diameter 16 mm at the opposite ends of the slot.
+
+![image alt]()
+
+3. Finish the sketch and use Extrude to form the holes.
+
+![image alt]()
+
+### Step 5: Adding the Main Rectangular Portion
+
+1. Start a sketch on the top surface of the base.
+2. Draw a centre-aligned rectangle measuring 40 mm × 10 mm.
+3. Finish the sketch and extrude the profile by 32 mm.
+
+### Step 6: Developing the Additional Rectangle
+
+1. Select the top face of the existing rectangular feature.
+2. Locate its centre and draw another rectangular profile using the specified 12 mm dimension.
+3. Extrude the new profile by 32 mm.
+
+### Step 7: Modifying the Edges
+
+1. Choose Chamfer from the Modify menu.
+
+![image alt]()
+
+2. Select the required edges of the rectangular portion.
+3. Apply chamfer to obtain the specified triangular cut profile.
+
+### Step 8: Designing the Connecting Geometry
+
+1. Open a sketch on the top face of the first rectangle.
+2. Draw a 32 mm straight line through the centre.
+3. Construct a 30 mm line at its endpoint.
+4. Join the two ends of this line with the corresponding ends of the rectangle.
+
+### Step 9: Creating the Downward Extrusion
+
+1. Select the newly formed closed sketch profile.
+2. Apply Extrude with a distance of -32 mm.
+3. Complete the feature to form the required lower portion.
+
+### Step 10: Constructing the Centre Circle
+
+1. Identify the centre of the connecting structure.
+2. Draw a circle with a diameter of 30 mm.
+3. Extrude the circle downward by -32 mm.
+
+### Step 11: Forming the Outer Circular Portion
+
+1. Select the upper surface of the extruded circle.
+2. Create two concentric circles with diameters of 30 mm and 20 mm.
+3. Finish the sketch and extrude the outer circular region by 10 mm.
+
+### Step 12: Finishing the 3D Component
+
+1. Finish design.
+
+![image alt]()
+
+### Step 13: Creating the Engineering Drawing
+
+1. Switch to the Drawing workspace.
+2. Select the ISO drawing standard.
+
+![image alt]()
+
+3. Place the isometric view of the completed component.
+
+### Step 14: Projecting the Required Views
+
+1. Use the Projected View feature to generate the orthographic views.
+2. Obtain the Front, Right and Top Views.
+3. Position the views neatly on the drawing sheet.
+
+### Step 15: Dimensioning the Drawing
+
+1. Apply Linear Dimensions for the straight edges and lengths.
+2. Specify the required Diameter and Radius measurements.
+3. Check the drawing and complete the dimensioning process.
+
+## OUTPUT
+
+### 3D Model
+
+![image alt]()
+
+### 2D Engineering Drawing
+
+![image alt]()
+
+## RESULT
+
+Thus the given sketch is drawn and drafted using Fusion 360 tool.
